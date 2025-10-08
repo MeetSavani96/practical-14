@@ -1,0 +1,115 @@
+[Mon Oct  6 23:40:08 2025] PHP 8.4.12 Development Server (http://localhost:8000) started
+[Mon Oct  6 23:40:28 2025] 127.0.0.1:51485 Accepted
+[Mon Oct  6 23:40:29 2025] 127.0.0.1:51485 [200]: GET /demo_login.php?id=6255ea06-37e1-421b-ab1d-5617aae71f0e&vscodeBrowserReqId=1759774228779
+[Mon Oct  6 23:40:29 2025] 127.0.0.1:51485 Closing
+[Mon Oct  6 23:40:29 2025] 127.0.0.1:51491 Accepted
+[Mon Oct  6 23:40:29 2025] 127.0.0.1:51491 [200]: GET /css/style.css
+[Mon Oct  6 23:40:29 2025] 127.0.0.1:51491 Closing
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51514 Accepted
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51516 Accepted
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51514 [200]: GET /demo_login.php
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51514 Closing
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51516 [200]: GET /css/style.css
+[Mon Oct  6 23:41:04 2025] 127.0.0.1:51516 Closing
+[Mon Oct  6 23:41:06 2025] 127.0.0.1:51523 Accepted
+[Mon Oct  6 23:41:06 2025] 127.0.0.1:51523 [200]: GET /favicon.ico
+[Mon Oct  6 23:41:06 2025] 127.0.0.1:51523 Closing
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51529 Accepted
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51532 Accepted
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51529 [200]: GET /demo_login.php
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51529 Closing
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51532 [200]: GET /css/style.css
+[Mon Oct  6 23:42:07 2025] 127.0.0.1:51532 Closing
+[Mon Oct  6 23:42:08 2025] 127.0.0.1:51540 Accepted
+[Mon Oct  6 23:42:08 2025] 127.0.0.1:51540 [200]: GET /favicon.ico
+[Mon Oct  6 23:42:08 2025] 127.0.0.1:51540 Closing
+[Mon Oct  6 23:44:56 2025] 127.0.0.1:51636 Accepted
+[Mon Oct  6 23:45:00 2025] 127.0.0.1:51636 Closed without sending a request; it was probably just an unused speculative preconnection
+[Mon Oct  6 23:45:00 2025] 127.0.0.1:51636 Closing
+[Mon Oct  6 23:45:04 2025] 127.0.0.1:51660 Accepted
+[Mon Oct  6 23:45:05 2025] 127.0.0.1:51660 Closed without sending a request; it was probably just an unused speculative preconnection
+[Mon Oct  6 23:45:05 2025] 127.0.0.1:51660 Closing
+[Mon Oct  6 23:45:06 2025] 127.0.0.1:51676 Accepted
+[Mon Oct  6 23:45:10 2025] 127.0.0.1:51676 Closed without sending a request; it was probably just an unused speculative preconnection
+[Mon Oct  6 23:45:10 2025] 127.0.0.1:51676 Closing
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53094 Accepted
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53094 [200]: GET /demo_login.php?id=15a69f1c-4fc2-4a1e-8fc3-4e088d2fd5bc&vscodeBrowserReqId=1759783398440
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53094 Closing
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53096 Accepted
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53096 [200]: GET /css/style.css
+[Tue Oct  7 02:13:18 2025] 127.0.0.1:53096 Closing
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53130 Accepted
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53130 [200]: POST /demo_login.php?id=15a69f1c-4fc2-4a1e-8fc3-4e088d2fd5bc&vscodeBrowserReqId=1759783398440
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53130 Closing
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53132 Accepted
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53132 [200]: GET /css/style.css
+[Tue Oct  7 02:14:11 2025] 127.0.0.1:53132 Closing
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53148 Accepted
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53148 [302]: POST /demo_login.php?id=15a69f1c-4fc2-4a1e-8fc3-4e088d2fd5bc&vscodeBrowserReqId=1759783398440
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53148 Closing
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53150 Accepted
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53150 [302]: GET /demo.php
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53150 Closing
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53152 Accepted
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53152 [200]: GET /demo_login.php
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53152 Closing
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53154 Accepted
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53154 [200]: GET /css/style.css
+[Tue Oct  7 02:14:23 2025] 127.0.0.1:53154 Closing
+[Tue Oct  7 02:14:44 2025] 127.0.0.1:53158 Accepted
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53158 [302]: POST /demo_login.php
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53158 Closing
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53160 Accepted
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53160 [302]: GET /demo.php
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53160 Closing
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53162 Accepted
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53162 [200]: GET /demo_login.php
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53162 Closing
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53164 Accepted
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53164 [200]: GET /css/style.css
+[Tue Oct  7 02:14:45 2025] 127.0.0.1:53164 Closing
+[Tue Oct  7 02:14:47 2025] 127.0.0.1:53166 Accepted
+[Tue Oct  7 02:14:47 2025] 127.0.0.1:53166 [200]: GET /css/style.css
+[Tue Oct  7 02:14:47 2025] 127.0.0.1:53166 Closing
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53238 Accepted
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53238 [200]: GET /demo_login.php
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53238 Closing
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53241 Accepted
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53242 Accepted
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53241 [200]: GET /css/style.css
+[Tue Oct  7 02:16:30 2025] 127.0.0.1:53241 Closing
+[Tue Oct  7 02:16:31 2025] 127.0.0.1:53242 [200]: GET /favicon.ico
+[Tue Oct  7 02:16:31 2025] 127.0.0.1:53242 Closing
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53253 Accepted
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53255 Accepted
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53253 [302]: GET /demo.php
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53253 Closing
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53255 [200]: GET /demo_login.php
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53255 Closing
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53257 Accepted
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53257 [200]: GET /css/style.css
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53257 Closing
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53259 Accepted
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53259 [200]: GET /favicon.ico
+[Tue Oct  7 02:16:42 2025] 127.0.0.1:53259 Closing
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53264 Accepted
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53266 Accepted
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53264 [302]: GET /demo.php
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53264 Closing
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53266 [200]: GET /demo_login.php
+[Tue Oct  7 02:16:45 2025] 127.0.0.1:53266 Closing
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53268 Accepted
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53268 [200]: GET /css/style.css
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53268 Closing
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53270 Accepted
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53270 [200]: GET /favicon.ico
+[Tue Oct  7 02:16:46 2025] 127.0.0.1:53270 Closing
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53272 Accepted
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53272 [200]: GET /demo_login.php
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53272 Closing
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53275 Accepted
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53276 Accepted
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53275 [200]: GET /css/style.css
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53275 Closing
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53276 [200]: GET /favicon.ico
+[Tue Oct  7 02:16:51 2025] 127.0.0.1:53276 Closing
